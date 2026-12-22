@@ -92,7 +92,7 @@ fun PlayerScreen(channel: Channel, onBack: () -> Unit) {
             .setMediaSourceFactory(
                 DefaultMediaSourceFactory(
                     DefaultHttpDataSource.Factory()
-                        .allowCrossProtocolRedirects(true)
+                        .setAllowCrossProtocolRedirects(true)
                         .setConnectTimeoutMs(15000)
                         .setReadTimeoutMs(30000)
                 )
