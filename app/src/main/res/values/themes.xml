@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.IceStream" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#071426</item>
+    </style>
+</resources>
